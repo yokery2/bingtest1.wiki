@@ -1,4 +1,5 @@
 
+<img src="[assets/images/example-image.png](https://github.com/yokery2/bingtest1/blob/main/assets/images/iShot_2024-07-14_01.46.08.png)" alt="transform model" style="width:50%;" />
 ## Example Scenario
 
 Suppose we have the following intermediate outputs and inputs at a particular sub-layer in the decoder:
