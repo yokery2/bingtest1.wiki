@@ -1,4 +1,4 @@
-Welcome to the bingtest1 wiki!
+
 ## Example Scenario
 
 Suppose we have the following intermediate outputs and inputs at a particular sub-layer in the decoder:
