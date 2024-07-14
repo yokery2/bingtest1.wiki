@@ -1,5 +1,5 @@
 
-<img src="https://github.com/yokery2/bingtest1/blob/main/assets/images/iShot_2024-07-14_01.46.08.png" alt="transform model" style="width:50%;" />
+<img src="https://github.com/yokery2/bingtest1/blob/main/assets/images/iShot_2024-07-14_01.46.08.png" alt="transform model" style="width:20%;" />
 
 ## Example Scenario
 
