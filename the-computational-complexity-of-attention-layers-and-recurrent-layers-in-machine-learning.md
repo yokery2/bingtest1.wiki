@@ -16,7 +16,7 @@ For example, if we have a sequence of $n$ words, each word $x_i$ is represented 
 Dot Product Calculation:
 
 To compute the attention score between two words $x_i$ and $x_j$, we perform a dot product of their vectors:
-$$\text{Attention_score}(x_i, x_j) = x_i \cdot x_j$$
+$$\text{Attention\_score}(x_i, x_j) = x_i \cdot x_j$$
 This involves multiplying the $d$-dimensional vector of $x_i$ by the $d$-dimensional vector of $x_j$, resulting in a single scalar value.
 
 
