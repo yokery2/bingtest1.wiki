@@ -7,7 +7,7 @@ An RNN processes sequences of data one step at a time, maintaining a hidden stat
 
 ### Hidden State Update Equation
 The hidden state update equation is typically written as:
-$$ h_t = \sigma(W_h h_{t-1} + W_x x_t + b) $$
+$$h_t = \sigma(W_h h_{t-1} + W_x x_t + b)$$
 
 Let's break down each component:
 1. **$h_t$**: The hidden state at time step $t$.
