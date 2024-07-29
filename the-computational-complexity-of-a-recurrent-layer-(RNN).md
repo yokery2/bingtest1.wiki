@@ -12,9 +12,7 @@ RNNs process sequences of data one element at a time, maintaining a hidden state
 2. **Hidden State Update**:
    - At each time step $t$, the RNN updates its hidden state $h_t$ based on the current input $x_t$ and the previous hidden state $h_{t-1}$.
    - The update rule typically involves a linear transformation followed by a non-linear activation function:
-     $$
-     h_t = \sigma(W_h h_{t-1} + W_x x_t + b)
-     $$
+     $$h_t = \sigma(W_h h_{t-1} + W_x x_t + b)$$
    - Here, $W_h \in \mathbb{R}^{d \times d}$ is the weight matrix for the hidden state, $W_x \in \mathbb{R}^{d \times d}$ is the weight matrix for the input, $b \in \mathbb{R}^d$ is the bias vector, and $\sigma$ is a non-linear activation function (e.g., tanh or ReLU).
 
 ### Complexity Analysis
