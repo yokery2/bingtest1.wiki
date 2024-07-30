@@ -22,29 +22,19 @@ For multi-class classification, the confusion matrix extends to a square matrix 
 Using the values from the confusion matrix, several important performance metrics can be calculated:
 
 - **Accuracy**: The proportion of the total number of predictions that were correct.
-  $$
-  \text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN}
-  $$
+  $$ \text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN}$$
 
 - **Precision**: The proportion of positive predictions that were actually correct.
-  $$
-  \text{Precision} = \frac{TP}{TP + FP}
-  $$
+  $$\text{Precision} = \frac{TP}{TP + FP}$$
 
 - **Recall (Sensitivity or True Positive Rate)**: The proportion of actual positives that were correctly identified.
-  $$
-  \text{Recall} = \frac{TP}{TP + FN}
-  $$
+  $$ \text{Recall} = \frac{TP}{TP + FN}$$
 
 - **F1 Score**: The harmonic mean of precision and recall.
-  $$
-  \text{F1 Score} = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
-  $$
+  $$\text{F1 Score} = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}$$
 
 - **Specificity (True Negative Rate)**: The proportion of actual negatives that were correctly identified.
-  $$
-  \text{Specificity} = \frac{TN}{TN + FP}
-  $$
+  $$\text{Specificity} = \frac{TN}{TN + FP}$$
 
 ### Example in Python using Scikit-learn
 Here's how you can compute and visualize a confusion matrix using Scikit-learn and Matplotlib, as mentioned in the text in the image:
