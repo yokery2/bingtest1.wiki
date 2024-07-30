@@ -1,3 +1,6 @@
+
+<img width="641" alt="iShot_2024-07-30_21 20 10" src="https://github.com/user-attachments/assets/15ae12b4-1457-437f-9687-b5ed4f2c6908">
+
 The term "autoregressive" in the context of language modeling refers to a model that generates each token in a sequence based on the tokens that have been generated so far. This means that the model predicts the next token by considering the entire sequence of previously generated tokens.
 
 ### Autoregressive Nature Explained
