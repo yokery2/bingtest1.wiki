@@ -1,4 +1,6 @@
 
+<img width="568" alt="iShot_2024-07-30_14 14 53" src="https://github.com/user-attachments/assets/5fcf36a5-7e5f-4026-a9d4-a0906029547b">
+
 The image shows the output of the nvidia-smi command, which provides detailed information about the NVIDIA GPU installed on the system. Here is a breakdown of the information displayed:
 
 Header Information
