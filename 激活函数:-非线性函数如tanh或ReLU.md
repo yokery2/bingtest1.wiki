@@ -1,5 +1,5 @@
 
-<img width="1298" alt="iShot_2024-07-31_10 50 51" src="https://github.com/user-attachments/assets/4fc7c955-43cf-47c7-a284-1dbb5dd1904f">
+<img alt="iShot_2024-07-31_10 50 51" src="https://github.com/user-attachments/assets/4fc7c955-43cf-47c7-a284-1dbb5dd1904f" width=50% height=50%>
 
 Certainly, I'll reformat the LaTeX formulas in the text to be compatible with Obsidian's display. Here's the reformatted version:
 
