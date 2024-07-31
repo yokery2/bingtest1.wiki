@@ -18,7 +18,7 @@ Certainly, I'll reformat the LaTeX formulas in the text to be compatible with Ob
 **1. Hyperbolic Tangent (tanh):**
 
 **Definition:** 
-$$ \tanh(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}} $$
+$$\tanh(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}}$$
 
 **Properties:**
 - Output Range: $-1$ to $1$
@@ -33,7 +33,7 @@ $$ \tanh(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}} $$
 **2. Rectified Linear Unit (ReLU):**
 
 **Definition:**
-$$ \text{ReLU}(x) = \max(0, x) $$
+$$\text{ReLU}(x) = \max(0, x)$$
 
 **Properties:**
 - Output Range: $0$ to $\infty$
