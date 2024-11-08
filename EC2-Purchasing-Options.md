@@ -1,4 +1,4 @@
-    root((EC2 Purchasing
+root((EC2 Purchasing
           Options))
         On-Demand Instances
             Characteristics
